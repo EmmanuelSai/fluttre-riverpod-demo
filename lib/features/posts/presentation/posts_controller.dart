@@ -2,8 +2,8 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/dio/dio_provider.dart';
 import '../../auth/presentation/auth_controller.dart';
-import '../data/post_models.dart';
-import '../data/posts_repository.dart';
+import '../data/models/post_model.dart';
+import '../data/repositories/posts_repository.dart';
 import '../data/datasources/posts_remote_data_source.dart';
 import '../data/repositories/posts_repository_impl.dart';
 

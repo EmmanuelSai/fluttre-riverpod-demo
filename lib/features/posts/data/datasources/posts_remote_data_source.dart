@@ -1,7 +1,7 @@
 import 'package:dio/dio.dart';
 
 import '../../../../core/constants/api_endpoints.dart';
-import '../post_models.dart';
+import '../models/post_model.dart';
 
 class PostsRemoteDataSource {
   PostsRemoteDataSource(this._dio);

@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-import '../../data/post_models.dart';
+import '../../data/models/post_model.dart';
 import '../posts_controller.dart';
 
 class PostEditPage extends ConsumerStatefulWidget {

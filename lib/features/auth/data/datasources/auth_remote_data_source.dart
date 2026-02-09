@@ -1,7 +1,7 @@
 import 'package:dio/dio.dart';
 
 import '../../../../core/constants/api_endpoints.dart';
-import '../auth_models.dart';
+import '../models/auth_model.dart';
 
 class AuthRemoteDataSource {
   AuthRemoteDataSource(this._dio);

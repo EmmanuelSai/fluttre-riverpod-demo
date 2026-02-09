@@ -1,4 +1,4 @@
-import 'post_models.dart';
+import '../models/post_model.dart';
 
 abstract class PostsRepository {
   Future<List<Post>> getAllPosts({String? token});

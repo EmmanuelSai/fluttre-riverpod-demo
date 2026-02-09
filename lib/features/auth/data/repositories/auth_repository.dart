@@ -1,4 +1,4 @@
-import 'auth_models.dart';
+import '../models/auth_model.dart';
 
 abstract class AuthRepository {
   Future<({String token, User user})> login({

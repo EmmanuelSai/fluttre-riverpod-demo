@@ -1,5 +1,5 @@
-import '../post_models.dart';
-import '../posts_repository.dart';
+import '../models/post_model.dart';
+import 'posts_repository.dart';
 import '../datasources/posts_remote_data_source.dart';
 
 class PostsRepositoryImpl implements PostsRepository {

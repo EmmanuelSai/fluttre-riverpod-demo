@@ -1,5 +1,5 @@
-import '../auth_models.dart';
-import '../auth_repository.dart';
+import '../models/auth_model.dart';
+import 'auth_repository.dart';
 import '../datasources/auth_remote_data_source.dart';
 
 

@@ -1,8 +1,8 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/dio/dio_provider.dart';
-import '../data/auth_models.dart';
-import '../data/auth_repository.dart';
+import '../data/models/auth_model.dart';
+import '../data/repositories/auth_repository.dart';
 import '../data/datasources/auth_remote_data_source.dart';
 import '../data/repositories/auth_repository_impl.dart';
 
